@@ -1,5 +1,5 @@
 # Minecraft Server Dockerfile
-FROM itzg/minecraft-server:latest
+FROM itzg/minecraft-server:java8
 
 # Set the working directory
 WORKDIR /data
